@@ -1,0 +1,638 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Trend Budge - News & Trends</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5f8;
+    color: #222;
+}
+
+/* HEADER */
+
+header {
+    background: #101827;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ffb703;
+}
+
+.header-right {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    cursor: pointer;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #202c40;
+    padding: 15px 6%;
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffb703;
+}
+
+/* BREAKING NEWS */
+
+.breaking {
+    background: #e63946;
+    color: white;
+    padding: 13px 6%;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+
+.hero {
+    padding: 35px 6%;
+}
+
+.hero-content {
+    background: #14213d;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+}
+
+.hero img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.hero-text {
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-text h1 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.tag {
+    color: #e63946;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* SEARCH */
+
+.search-area {
+    padding: 10px 6% 25px;
+}
+
+.search-area input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+/* MAIN CONTENT */
+
+.container {
+    padding: 20px 6%;
+}
+
+.section-heading {
+    font-size: 27px;
+    margin-bottom: 25px;
+    border-left: 5px solid #e63946;
+    padding-left: 12px;
+}
+
+/* NEWS GRID */
+
+.news-grid {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.news-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+}
+
+.news-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.news-info {
+    padding: 18px;
+}
+
+.news-info h3 {
+    margin: 12px 0;
+    font-size: 20px;
+}
+
+.news-info p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 15px;
+    color: #e63946;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CATEGORY */
+
+.category {
+    background: #fff0f0;
+    color: #e63946;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101827;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin-top: 12px;
+    color: #ccc;
+}
+
+/* MOBILE */
+
+@media(max-width: 750px) {
+
+    .hero-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero img {
+        height: 230px;
+    }
+
+    .hero-text h1 {
+        font-size: 25px;
+    }
+
+    header {
+        padding: 18px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">Trend Budge.</div>
+
+    <div class="header-right">
+
+        <button onclick="changeLanguage()">
+            हिंदी / English
+        </button>
+
+    </div>
+
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a href="#home">Home</a>
+    <a href="#cricket">Cricket</a>
+    <a href="#sports">Sports</a>
+    <a href="#news">India News</a>
+    <a href="#technology">Technology</a>
+    <a href="#science">Science</a>
+    <a href="#automobile">Automobile</a>
+    <a href="#education">Education</a>
+    <a href="#politics">Politics</a>
+
+</nav>
+
+<!-- BREAKING NEWS -->
+
+<div class="breaking">
+
+    🔴 BREAKING NEWS :
+    Welcome to Trend Budge - Your Daily News Destination
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <img
+        src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1000"
+        alt="Newspaper and news">
+
+        <div class="hero-text">
+
+            <span class="tag">WELCOME TO TREND BUDGE</span>
+
+            <h1>
+                Stay Updated With The World
+            </h1>
+
+            <p>
+                Latest news, cricket, technology,
+                science, education and much more.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SEARCH -->
+
+<div class="search-area">
+
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="Search news, sports, technology..."
+    oninput="searchNews()">
+
+</div>
+
+<!-- NEWS SECTION -->
+
+<main class="container">
+
+    <h2 class="section-heading">
+        🔥 Latest Trending Stories
+    </h2>
+
+    <div class="news-grid" id="newsGrid">
+
+        <!-- CRICKET -->
+
+        <article class="news-card" id="cricket">
+
+            <img
+            src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800"
+            alt="Cricket">
+
+            <div class="news-info">
+
+                <span class="category">CRICKET</span>
+
+                <h3>Latest Cricket Updates</h3>
+
+                <p>
+                    Explore cricket matches,
+                    players and tournament updates.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read More →
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- SPORTS -->
+
+        <article class="news-card" id="sports">
+
+            <img
+            src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800"
+            alt="Sports">
+
+            <div class="news-info">
+
+                <span class="category">SPORTS</span>
+
+                <h3>Sports World</h3>
+
+                <p>
+                    Discover sports events,
+                    competitions and achievements.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read More →
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- TECHNOLOGY -->
+
+        <article class="news-card" id="technology">
+
+            <img
+            src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800"
+            alt="Technology">
+
+            <div class="news-info">
+
+                <span class="category">TECHNOLOGY</span>
+
+                <h3>Future of Technology</h3>
+
+                <p>
+                    Explore artificial intelligence,
+                    gadgets and digital innovation.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read More →
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- SCIENCE -->
+
+        <article class="news-card" id="science">
+
+            <img
+            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800"
+            alt="Science">
+
+            <div class="news-info">
+
+                <span class="category">SCIENCE</span>
+
+                <h3>Science & Discoveries</h3>
+
+                <p>
+                    Learn about space,
+                    research and scientific discoveries.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read More →
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- AUTOMOBILE -->
+
+        <article class="news-card" id="automobile">
+
+            <img
+            src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800"
+            alt="Automobile">
+
+            <div class="news-info">
+
+                <span class="category">AUTOMOBILE</span>
+
+                <h3>Cars & Automobile News</h3>
+
+                <p>
+                    Discover new cars,
+                    electric vehicles and automobile trends.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read More →
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- EDUCATION -->
+
+        <article class="news-card" id="education">
+
+            <img
+            src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800"
+            alt="Education">
+
+            <div class="news-info">
+
+                <span class="category">EDUCATION</span>
+
+                <h3>School & College Updates</h3>
+
+                <p>
+                    Explore education news,
+                    exams and student opportunities.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read More →
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- POLITICS -->
+
+        <article class="news-card" id="politics">
+
+            <img
+            src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800"
+            alt="Politics">
+
+            <div class="news-info">
+
+                <span class="category">POLITICS</span>
+
+                <h3>Politics & Current Affairs</h3>
+
+                <p>
+                    Understand government,
+                    policies and political developments.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read More →
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- WORLD NEWS -->
+
+        <article class="news-card" id="news">
+
+            <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800"
+            alt="World news">
+
+            <div class="news-info">
+
+                <span class="category">WORLD NEWS</span>
+
+                <h3>India & World News</h3>
+
+                <p>
+                    Read about important events
+                    happening around the world.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read More →
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>Trend Budge.</h2>
+
+    <p>
+        News | Sports | Technology | Education
+    </p>
+
+    <p>
+        © 2026 Trend Budge. All Rights Reserved.
+    </p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function searchNews() {
+
+    let input = document
+    .getElementById("searchInput")
+    .value.toLowerCase();
+
+    let cards = document
+    .querySelectorAll(".news-card");
+
+    cards.forEach(function(card) {
+
+        let content = card.innerText.toLowerCase();
+
+        if(content.includes(input)) {
+
+            card.style.display = "";
+
+        } else {
+
+            card.style.display = "none";
+
+        }
+
+    });
+
+}
+
+let hindi = false;
+
+function changeLanguage() {
+
+    hindi = !hindi;
+
+    document.querySelector(".hero-text h1").innerText =
+    hindi
+    ? "दुनिया की हर खबर से रहें अपडेट"
+    : "Stay Updated With The World";
+
+    document.querySelector(".hero-text p").innerText =
+    hindi
+    ? "खबरें, क्रिकेट, तकनीक, विज्ञान और शिक्षा की जानकारी।"
+    : "Latest news, cricket, technology, science, education and much more.";
+
+}
+
+</script>
+
+</body>
+</html>
